@@ -1,0 +1,10 @@
+Retrieval-Augmented Generation (RAG) combines information retrieval with text generation.
+In a typical pipeline, documents are split into chunks and converted to embeddings.
+Those embeddings are stored in a vector database such as Pinecone.
+At query time, the user question is embedded, and the most relevant chunks are retrieved.
+The language model then generates an answer grounded on retrieved context.
+
+Benefits of RAG include:
+- More factual and up-to-date answers (depending on source data quality).
+- Better traceability by showing source chunks.
+- Reduced hallucinations compared to generation without context.
